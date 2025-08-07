@@ -1,0 +1,56 @@
+.headerTitle{
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+
+body{
+    text-align: center;
+    background-color: beige;
+    margin: 0 auto;
+    background-image: url("Anime-Kimi-No-Na-Wa-Romance-Background-Wallpaper-105789.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.portrait{
+    width: 200px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+.Header{
+    text-align: center;
+}
+.description{
+    text-align: center;
+    font-size: 35px;
+    color: white;
+}
+
+h1{
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: white;
+}
+
+h2{
+    text-align: center;
+    font-size: 25px;
+    color: white;
+}
+
+h3{
+    text-align: center;
+    font-size: 25px;
+    color: white;
+}
+.educ{
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
